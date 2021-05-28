@@ -32,6 +32,7 @@ Licence: Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-
 **12장. 세그 위트와 거래 가변성**
 
 **13장. 밀레니얼 세대의 투자수단**
+
 **14장. 암호화폐의 거버넌스**
 
 **15장. ICO는 크라우드펀딩**
@@ -41,7 +42,9 @@ Licence: Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-
 **17장. 3세대 암호화폐**
 
 **18장. 새로운 암호화폐 기술**
+
 **19장. 암호화폐의 미래**
+
 **20장. 맺는말** 
 
 부록 
